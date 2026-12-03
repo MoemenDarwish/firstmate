@@ -1,0 +1,2 @@
+fm-lint.sh: private mode --internal-unknown did not exit; refusing to continue as the lint owner
+rc=70

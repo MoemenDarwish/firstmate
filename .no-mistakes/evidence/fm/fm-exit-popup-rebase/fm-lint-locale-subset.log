@@ -1,0 +1,9 @@
+ok - both millisecond clocks parse dot, comma, and Arabic decimal separators
+ok - fm-lint.sh finishes normally under a non-dot decimal locale (ar_EG.UTF-8)
+ok - fm-lint.sh: a private mode that does not exit is refused instead of running as the lint owner
+ok - fm-lint.sh explicit paths bypass changed-file mode selection
+not ok - zero changed lint targets must exit 0, got 1
+fm-lint.sh: ShellCheck 0.11.0 (pinned 0.11.0)
+fm-lint.sh: local changed-file mode; ShellCheck source following disabled
+fm-lint.sh: no changed lint targets
+fm-lint-workflows.sh: actionlint not found; install actionlint 1.7.12 with bin/fm-install-actionlint.sh <destination-directory> and put that directory on PATH.
