@@ -1,0 +1,99 @@
+=== root=BASE /opt/homebrew/bin/bash LC_ALL=ar_EG.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=5.3.20(1)-release LC_ALL=ar_EG.UTF-8 EPOCHREALTIME=1796388214Ù429147
+now=[1796388214Ù429161]
+/tmp/probe.sh: line 4: 1796388214Ù429161: value too great for base (error token is "1796388214Ù429161")
+/tmp/probe.sh: line 5: 1796388214Ù429161: value too great for base (error token is "1796388214Ù429161")
+=== root=BASE /bin/bash LC_ALL=ar_EG.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=3.2.57(1)-release LC_ALL=ar_EG.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /opt/homebrew/bin/bash LC_ALL=ar_EG.UTF-8
+bash=5.3.20(1)-release LC_ALL=ar_EG.UTF-8 EPOCHREALTIME=1796388214Ù462228
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /bin/bash LC_ALL=ar_EG.UTF-8
+bash=3.2.57(1)-release LC_ALL=ar_EG.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /opt/homebrew/bin/bash LC_ALL=de_DE.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: Zeile 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=5.3.20(1)-release LC_ALL=de_DE.UTF-8 EPOCHREALTIME=1796388214,497079
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /bin/bash LC_ALL=de_DE.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=3.2.57(1)-release LC_ALL=de_DE.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /opt/homebrew/bin/bash LC_ALL=de_DE.UTF-8
+bash=5.3.20(1)-release LC_ALL=de_DE.UTF-8 EPOCHREALTIME=1796388214,528955
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /bin/bash LC_ALL=de_DE.UTF-8
+bash=3.2.57(1)-release LC_ALL=de_DE.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /opt/homebrew/bin/bash LC_ALL=fr_FR.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: ligne 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=5.3.20(1)-release LC_ALL=fr_FR.UTF-8 EPOCHREALTIME=1796388214,563454
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /bin/bash LC_ALL=fr_FR.UTF-8
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=3.2.57(1)-release LC_ALL=fr_FR.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /opt/homebrew/bin/bash LC_ALL=fr_FR.UTF-8
+bash=5.3.20(1)-release LC_ALL=fr_FR.UTF-8 EPOCHREALTIME=1796388214,594608
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /bin/bash LC_ALL=fr_FR.UTF-8
+bash=3.2.57(1)-release LC_ALL=fr_FR.UTF-8 EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /opt/homebrew/bin/bash LC_ALL=C
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=5.3.20(1)-release LC_ALL=C EPOCHREALTIME=1796388214.624718
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=BASE /bin/bash LC_ALL=C
+/tmp/oldroot/bin/fm-wake-lib.sh: line 14: /tmp/oldroot/bin/fm-path-lib.sh: No such file or directory
+bash=3.2.57(1)-release LC_ALL=C EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /opt/homebrew/bin/bash LC_ALL=C
+bash=5.3.20(1)-release LC_ALL=C EPOCHREALTIME=1796388214.653973
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+=== root=FIXED /bin/bash LC_ALL=C
+bash=3.2.57(1)-release LC_ALL=C EPOCHREALTIME=
+now=[1796388214]
+arith ok: now-5=1796388209
+date=1796388214 delta=0
+1..9
+ok - fm_dirname_to and fm_basename_to match dirname and basename on every edge case
+ok - fm_epoch_seconds_to reads the clock like date +%s and forks date at most as often
+ok - fm_epoch_seconds_to never reads a second earlier than the realtime clock
+ok - fm_epoch_seconds_to yields integer seconds for dot, comma, and Arabic decimal separators
+ok - signal seen paths and absolute lock paths are byte-identical to the dirname/basename/tr forms
+ok - recovery marker reads accept exactly the one-line records wc -l accepted
+ok - window_to_task resolves every recorded window exactly as the grep/tail/cut pipeline did
+ok - classify stat helpers resolve the kernel name once per process
+ok - status identity and size come from one stat read and match the single helpers
+FM_TEST_COMPLETE
